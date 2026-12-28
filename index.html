@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>网络平台部 · Overlay 业务体系与运营分析</title>
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/operations.css" />
+    <link rel="stylesheet" href="styles/canvas.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brandmark">
+            <svg viewBox="0 0 30 30" fill="none" stroke="white" stroke-width="2">
+              <path d="M5 7L15 2l10 5v11l-10 7-10-7z" />
+              <path d="M5 7l10 6 10-6M15 13v12M5 18l10-5 10 5" />
+            </svg>
+          </div>
+          <div><strong>网络平台部</strong><small>Overlay 业务体系与运营分析</small></div>
+        </div>
+        <nav id="nav"></nav>
+        <div class="sidebarfoot">
+          <b>16 人 · 共享专业能力</b>普列 · 体系设计与主动运营<br />Underlay · 提供运行反馈
+          <div class="local">V3.1 · 可视化编辑工作台</div>
+        </div>
+      </aside>
+      <div class="workspace">
+        <header class="topbar">
+          <div class="crumb">部门空间 <span style="color: #a9b7c5">/</span> <b id="crumb">部门总览</b></div>
+          <div class="tools">
+            <span class="demo-tag">演示数据 · 待真实验证</span
+            ><button class="ghost" onclick="guide()">使用说明</button
+            ><button onclick="exportData()">导出数据</button
+            ><button onclick="document.getElementById('importer').click()">导入</button
+            ><input
+              type="file"
+              id="importer"
+              accept=".json,application/json"
+              hidden
+              onchange="importData(this)"
+            />
+          </div>
+        </header>
+        <main class="main" id="main"></main>
+      </div>
+    </div>
+    <dialog id="modal"></dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="src/seed.js"></script>
+    <script src="src/model.js"></script>
+    <script src="src/ui.js"></script>
+    <script src="src/overview.js"></script>
+    <script src="src/business.js"></script>
+    <script src="src/people.js"></script>
+    <script src="src/relationships.js"></script>
+    <script src="src/reviews.js"></script>
+    <script src="src/planning.js"></script>
+    <script src="src/canvas.js"></script>
+    <script src="src/app.js"></script>
+  </body>
+</html>
